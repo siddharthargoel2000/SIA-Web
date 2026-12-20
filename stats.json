@@ -1,8 +1,59 @@
 {
   "schema_version": 1,
-  "last_updated": null,
+  "last_updated": "2026-12-21T01:43:25+05:30",
   "timezone": "Asia/Kolkata",
-  "summary": null,
-  "subjects": [],
-  "weekly_progress": null
+  "summary": {
+    "total_study_seconds": 72,
+    "completed_topics": 0,
+    "total_topics": 96,
+    "topic_completion_percent": 0.0,
+    "week_study_seconds": 0,
+    "streak_days": 0
+  },
+  "subjects": [
+    {
+      "name": "Polity",
+      "study_seconds": 72
+    }
+  ],
+  "weekly_progress": {
+    "week_start": "2026-12-21",
+    "days": [
+      {
+        "date": "2026-12-21",
+        "weekday": "Mon",
+        "study_seconds": 0
+      },
+      {
+        "date": "2026-12-22",
+        "weekday": "Tue",
+        "study_seconds": 0
+      },
+      {
+        "date": "2026-12-23",
+        "weekday": "Wed",
+        "study_seconds": 0
+      },
+      {
+        "date": "2026-12-24",
+        "weekday": "Thu",
+        "study_seconds": 0
+      },
+      {
+        "date": "2026-12-25",
+        "weekday": "Fri",
+        "study_seconds": 0
+      },
+      {
+        "date": "2026-12-26",
+        "weekday": "Sat",
+        "study_seconds": 0
+      },
+      {
+        "date": "2026-12-27",
+        "weekday": "Sun",
+        "study_seconds": 0
+      }
+    ]
+  }
 }
